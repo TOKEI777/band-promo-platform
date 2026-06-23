@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Band Analytics</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <main class="container">
+        <section class="hero">
+            <h1>Audience Analytics</h1>
+            <p class="subtitle">Simple engagement summary for the upcoming set</p>
+        </section>
+
+        <section class="card">
+            <h2>Overview</h2>
+            <p><strong>Total responses:</strong> {{ total_responses }}</p>
+            <p><strong>Most anticipated song:</strong> {{ most_anticipated_song }}</p>
+        </section>
+
+        <section class="card">
+            <h2>Song Interest</h2>
+            {% if song_counts %}
+                <ul>
+                    {% for song, count in song_counts %}
+                        <li>{{ song }}: {{ count }}</li>
+                    {% endfor %}
+                </ul>
+            {% else %}
+                <p>No song data yet.</p>
+            {% endif %}
+        </section>
+
+        <section class="card">
+            <h2>Referral Sources</h2>
+            {% if source_counts %}
+                <ul>
+                    {% for source, count in source_counts %}
+                        <li>{{ source }}: {{ count }}</li>
+                    {% endfor %}
+                </ul>
+            {% else %}
+                <p>No referral data yet.</p>
+            {% endif %}
+        </section>
+
+        <a href="/">Back to home</a>
+    </main>
+</body>
+</html>

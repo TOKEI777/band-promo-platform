@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>HazelAri | Band Promo</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+    <main class="container">
+        <section class="hero">
+            <h1>HazelAri</h1>
+            <p class="subtitle">Waterloo-based J-rock / anisong cover band</p>
+        </section>
+
+        <section class="card">
+            <h2>Performance Timeline</h2>
+
+            <div class="timeline">
+
+                <div class="timeline-item past">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>Anime North Busking</h3>
+                            <span class="timeline-date">May.29th 2026</span>
+                        </div>
+                        <p>
+                            Informal busking performance at Anime North with anime, Vocaloid,
+                            and J-rock covers. This performance helped us test live arrangements
+                            and connect with local anime music fans.
+                        </p>
+                    </div>
+                </div>
+
+
+
+                <div class="timeline-item upcoming">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>Live Performance with Animusic Ensemble, University of Waterloo</h3>
+                            <span class="timeline-date">June 27th 2026</span>
+                        </div>
+
+                        <p>
+                            Preparing a full-band set including Alter Ego and Musica Celestis.
+                        </p>
+                    </div>
+                </div>
+
+
+                <div class="timeline-item upcoming">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>EngTal with EngSoc, University of Waterloo</h3>
+                            <span class="timeline-date">July 3rd 2026</span>
+                        </div>
+
+                        <p>
+                            Preparing a full-band set including Lost One's Weeping, Alter Ego,
+                            and Musica Celestis.
+                        </p>
+                    </div>
+                </div>
+
+
+                <div class="timeline-item upcoming">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>Live Performance with JamNetwork, University of Waterloo</h3>
+                            <span class="timeline-date">July 18th 2026</span>
+                        </div>
+                        <p>
+                            A future performance concept focused on high-energy anisong
+                            and Japanese alternative rock covers.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Setlist</h2>
+            <ul class="setlist">
+                <li>Lost One's Weeping — Neru</li>
+                <li>Moudoku Ga Osou — Hihumi</li>
+                <li>Alter Ego — Ave Mujica</li>
+                <li>Musica Celestis — Ave Mujica</li>
+            </ul>
+        </section>
+
+        <section class="card">
+            <h2>Audience Interest Form</h2>
+            <form action="/submit" method="POST">
+                <label for="name">Name / Nickname</label>
+                <input type="text" id="name" name="name" placeholder="Optional">
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="Optional">
+
+                <label for="favorite_song">Which song are you most excited to hear live?</label>
+                <select id="favorite_song" name="favorite_song" required>
+                    <option value="">Select one</option>
+                    <option value="Lost One's Weeping">Lost One's Weeping</option>
+                    <option value="Alter Ego">Alter Ego</option>
+                    <option value="Musica Celestis">Musica Celestis</option>
+                </select>
+
+                <label for="source">How did you hear about us?</label>
+                <select id="source" name="source" required>
+                    <option value="">Select one</option>
+                    <option value="Friend">Friend</option>
+                    <option value="Instagram">Instagram</option>
+                    <option value="Discord">Discord</option>
+                    <option value="Campus event">Campus event</option>
+                    <option value="Other">Other</option>
+                </select>
+
+                <label for="comment">Comment</label>
+                <textarea id="comment" name="comment" rows="4" placeholder="Optional"></textarea>
+
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+
+        <section class="card contact-card">
+            <h2>Contact Us</h2>
+
+            <p>
+                Interested in inviting us to perform, collaborating, or following our next live set?
+            </p>
+            <p>
+                Reach out or follow us below!!
+            </p>
+
+            <div class="social-links">
+                <a href="https://www.instagram.com/hazelari_band" target="_blank" rel="noopener noreferrer">
+                    Instagram
+                </a>
+                <!-- <a href="https://www.youtube.com/@your_channel" target="_blank">YouTube</a> -->
+                <a href="h947zhan@uwaterloo.ca">Email</a>
+            </div>
+        </section>
+
+    </main>
+</body>
+
+</html>
